@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!--==================== UNICONS ====================-->
+        <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+        
+        <!--==================== SWIPER CSS ====================-->
+        <link rel="stylesheet" href="./packages/css/swiper-bundle.min.css">
+        
+        <!--==================== CSS ====================-->
+        <link rel="stylesheet" href="./packages/css/styles.css">
+
+        <title>Kamal Ben Omar</title>
+    </head>
+    <body>
+        <!--==================== HEADER ====================-->
+        <header class="header" id="header">
+            <nav class="nav container">
+                <a href="#" class="nav__logo">Kamal Ben Omar</a>
+                <div class="nav__menu" id="nav-menu">
+                    <ul class="nav__list grid">
+                        <li class="nav__item">
+                            <a href="#home" class="nav__link">
+                                <i class="uil uil-estate nav__icon"></i>Home
+                            </a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#about" class="nav__link">
+                                <i class="uil uil-user nav__icon"></i>About
+                            </a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#skills" class="nav__link">
+                                <i class="uil uil-file-alt nav__icon"></i>Skills
+                            </a>
+                        </li>
+                          <li class="nav__item">
+                            <a href="#services" class="nav__link">
+                                <i class="uil uil-briefcase-alt nav__icon"></i>Services
+                            </a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#portfolio" class="nav__link">
+                                <i class="uil uil-scenery nav__icon"></i>Portfolio                                
+                            </a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#contact" class="nav__link">
+                                <i class="uil uil-message nav__icon"></i>Contact                               
+                            </a>
+                        </li>
+                    </ul>
+                    <i class="uil uil-times nav__close" id="nav-close"></i>
+                </div>
+                <div class="nav__btns">
+                    <!-- Theme change button -->
+
+                    <i class="uil uil-moon change-theme" id="theme-button"></i>
+
+                    <div class="nav__toggle" id="nav-toggle">
+                        <i class="uil uil-apps"></i>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!--==================== MAIN ====================-->
+        <main class="main">
+            <!--==================== HOME ====================-->
+            <section class="home section" id="home">
+                <div class="home__container container grid">
+                    <div class="home__content grid">
+                        <div class="home__social">
+                            <a href="https://www.linkedin.com/in/kamal-ben-omar/" target="_blank" class="home__social-icon">
+                                <i class="uil uil-linkedin-alt"></i>
+                            </a>
+                        
+                            <a href="https://github.com/kamal-Ben-Omar" target="_blank" class="home__social-icon">
+                                <i class="uil uil-github-alt"></i>
+                            </a>
+                        </div>
+
+                        <div class="home__img">
+                            <svg class="home__blob" viewBox="0 0 200 187" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                <mask id="mask0" mask-type="alpha">
+                                    <path d="M190.312 36.4879C206.582 62.1187 201.309 102.826 182.328 134.186C163.346 165.547 
+                                    130.807 187.559 100.226 186.353C69.6454 185.297 41.0228 161.023 21.7403 129.362C2.45775 
+                                    97.8511 -7.48481 59.1033 6.67581 34.5279C20.9871 10.1032 59.7028 -0.149132 97.9666 
+                                    0.00163737C136.23 0.303176 174.193 10.857 190.312 36.4879Z"/>
+                                </mask>
+                                <g mask="url(#mask0)">
+                                    <path d="M190.312 36.4879C206.582 62.1187 201.309 102.826 182.328 134.186C163.346 
+                                    165.547 130.807 187.559 100.226 186.353C69.6454 185.297 41.0228 161.023 21.7403 
+                                    129.362C2.45775 97.8511 -7.48481 59.1033 6.67581 34.5279C20.9871 10.1032 59.7028 
+                                    -0.149132 97.9666 0.00163737C136.23 0.303176 174.193 10.857 190.312 36.4879Z"/>
+                                    <image class="home__blob-img" x="" xlink:href="packages\images\shutterstock_326196896.jpg"/>
+                                </g>
+                            </svg>
+                        </div>
+
+                        <div class="home__data">
+                            <h1 class="home__title typewriter" id="title"></h1>
+                            <h3 class="home__subtitle typewriter" id="subtitle"></h3>
+                            <p class="home__description typewriter" id="description">
+                                Data & BI Engineering Student passionate<br>
+                                about turning data into actionable insights.<br>
+                                Eager to explore new opportunities in data engineering,<br>
+                                business intelligence, and machine learning.<br>
+                                Driven by curiosity and a commitment to innovation.<br>
+                                Ready to contribute and grow in dynamic environments.
+                            </p>
+                            
+                            <a href="#contact" class="button button--flex home__button">
+                                Contact Me<i class="uil uil-message button__icon"></i>
+                            </a>
+                        </div>
+                        
+                    </div>
+                    <script src="packages\js\script.js"></script>
+
+                    <div class="home__scroll">
+                        <a href="#about" class="home__scroll-button button--flex">
+                            <i class="uil uil-mouse-alt home__scroll-mouse"></i>
+                            <span class="home__scroll-name">Scroll Down</span>
+                            <i class="uil uil-arrow-down home__scroll-arrow"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!--==================== ABOUT ====================-->
+            <section class="about section" id="about">
+                <h2 class="section__title">About Me</h2>
+                <span class="section__subtitle">My Introduction</span>
+            
+                <div class="about__container container grid">
+                    <img src="packages/images/WhatsApp Image 2024-08-27 at 14.21.52.jpeg" alt="" class="about__img">
+                    <div class="about__data">
+                        <p class="about__description">
+                            Data Engineering student & Business Intelligence with a strong passion for data-driven solutions. I thrive on learning and applying new technologies to solve real-world problems. I'm always eager to take on challenges and grow in the fields of data engineering, business intelligence, and beyond.
+                        </p>
+                        <div class="about__info">
+                            <div>
+                                <span class="about__info-title">02+</span>
+                                <span class="about__info-name">Years <br> experience</span>
+                            </div>
+                            <div>
+                                <span class="about__info-title">09+</span>
+                                <span class="about__info-name">Completed <br> certifications</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+          <!--==================== SKILLS ====================-->
+<section class="skills section" id="skills">
+    <h2 class="section__title">Skills</h2>
+    <span class="section__subtitle">My technical expertise</span>
+
+    <div class="skills__container container grid">
+        <div>
+            <!--==================== SKILL-1 ====================-->
+            <div class="skills__content skills__open">
+                <div class="skills__header">
+                    <i class="uil uil-brackets-curly skills__icon"></i>
+                    <div>
+                        <h1 class="skills__title">Programming Languages</h1>
+                        <span class="skills__subtitle">Various languages I've mastered</span>
+                    </div>
+                    <i class="uil uil-angle-down skills__arrow"></i>
+                </div>
+                <div class="skills__list grid">
+                    <div class="skills__data">
+                        <h3 class="skills__name">Python</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">Java</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">SQL</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">R</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!--==================== SKILL-2 ====================-->
+            <div class="skills__content skills__close">
+                <div class="skills__header">
+                    <i class="uil uil-database skills__icon"></i>
+                    <div>
+                        <h1 class="skills__title">Database</h1>
+                        <span class="skills__subtitle">Database technologies I work with</span>
+                    </div>
+                    <i class="uil uil-angle-down skills__arrow"></i>
+                </div>
+                <div class="skills__list grid">
+                    <div class="skills__data">
+                        <h3 class="skills__name">PostgreSQL</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">MySQL</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">MongoDB</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">SQL Server</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!--==================== SKILL-3 ====================-->
+            <div class="skills__content skills__close">
+                <div class="skills__header">
+                    <i class="uil uil-chart-line skills__icon"></i>
+                    <div>
+                        <h1 class="skills__title">Data Visualization</h1>
+                        <span class="skills__subtitle">Tools for data visualization</span>
+                    </div>
+                    <i class="uil uil-angle-down skills__arrow"></i>
+                </div>
+                <div class="skills__list grid">
+                    <div class="skills__data">
+                        <h3 class="skills__name">Tableau</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">Power BI</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">Excel</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!--==================== SKILL-4 ====================-->
+            <div class="skills__content skills__close">
+                <div class="skills__header">
+                    <i class="uil uil-robot skills__icon"></i>
+                    <div>
+                        <h1 class="skills__title">Artificial Intelligence</h1>
+                        <span class="skills__subtitle">AI models</span>
+                    </div>
+                    <i class="uil uil-angle-down skills__arrow"></i>
+                </div>
+                <div class="skills__list grid">
+                    <div class="skills__data">
+                        <h3 class="skills__name">Machine Learning</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">Deep Learning</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">NLP</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">LangChains</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">Transformers</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <!--==================== SKILL-5 ====================-->
+            <div class="skills__content skills__close">
+                <div class="skills__header">
+                    <i class="uil uil-cloud skills__icon"></i>
+                    <div>
+                        <h1 class="skills__title">Cloud</h1>
+                        <span class="skills__subtitle">Cloud computing platforms</span>
+                    </div>
+                    <i class="uil uil-angle-down skills__arrow"></i>
+                </div>
+                <div class="skills__list grid">
+                    <div class="skills__data">
+                        <h3 class="skills__name">Azure</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">Google Cloud Platform</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">AWS</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">Databricks</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">Snowflake</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">Azure Data Factory</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">Azure Synapse</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!--==================== SKILL-6 ====================-->
+            <div class="skills__content skills__close">
+                <div class="skills__header">
+                    <i class="uil uil-server skills__icon"></i>
+                    <div>
+                        <h1 class="skills__title">Big Data</h1>
+                        <span class="skills__subtitle">Technologies for big data</span>
+                    </div>
+                    <i class="uil uil-angle-down skills__arrow"></i>
+                </div>
+                <div class="skills__list grid">
+                    <div class="skills__data">
+                        <h3 class="skills__name">Hadoop</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">Spark</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">Airflow</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">Kafka</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">Hive</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">Impala</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">Nifi</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!--==================== SKILL-7 ====================-->
+            <div class="skills__content skills__close">
+                <div class="skills__header">
+                    <i class="uil uil-server skills__icon"></i>
+                    <div>
+                        <h1 class="skills__title">Operating Systems</h1>
+                        <span class="skills__subtitle">System tools</span>
+                    </div>
+                    <i class="uil uil-angle-down skills__arrow"></i>
+                </div>
+                <div class="skills__list grid">
+                    <div class="skills__data">
+                        <h3 class="skills__name">Windows</h3>
+                    </div>
+                    <div class="skills__data">
+                        <h3 class="skills__name">Linux</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+              <!--==================== QUALIFICATION ====================-->
+        <section class="qualification__section">
+            <h2 class="section__title">Qualification</h2>
+            <span class="section__subtitle">My personal journey</span>
+
+            <div class="qualification__container container">
+                <div class="qualification__tabs">
+                    <div class="qualification__button button--flex qualification__active" data-target='#education'>
+                        <i class="uil uil-graduation-cap qualification__icon"></i>
+                        Education
+                    </div>
+
+                    <div class="qualification__button button--flex" data-target="#work">
+                        <i class="uil uil-briefcase-alt qualification__icon"></i>
+                        Experience professionnelle
+                    </div>
+                </div>
+
+                <div class="qualification__sections">
+            <!--==================== QUALIFICATION CONTENT 1 ====================-->
+            <div class="qualification__content qualification__active" data-content id="education">
+             <!--==================== QUALIFICATION 1 ====================--> 
+             <div class="qualification__data">
+                 <div>
+                     <h3 class="qualification__title">Baccalaureate in physical science</h3>
+                     <span class="qualification__subtitle">Zagoura, Morocco</span>
+                     <div class="qualification__calendar">
+                        <i class="uil uil-calendar-alt"></i>
+                        2019 - 2020
+                     </div>
+                 </div>
+
+                 <div>
+                     <span class="qualification__rounder"></span>
+                     <span class="qualification__line"></span>
+                 </div>
+             </div>
+             
+             <!--==================== QUALIFICATION 2 ====================--> 
+             <div class="qualification__data">
+                <div></div>
+                <div>
+                   <span class="qualification__rounder"></span>
+                   <span class="qualification__line"></span>
+                </div>
+
+                <div>
+                    <h3 class="qualification__title">license in FPO SMI</h3>
+                    <span class="qualification__subtitle">Ouarzazate, Morocco</span>
+                    <div class="qualification__calendar">
+                       <i class="uil uil-calendar-alt"></i>
+                       2019 - 2020
+                    </div>
+                </div>
+            </div> 
+
+            <!--==================== QUALIFICATION 3 ====================--> 
+            <div class="qualification__data">
+                <div>
+                    <h3 class="qualification__title"> Master in Cloud Software Engineering at FSK</h3>
+                    <span class="qualification__subtitle">Kenitra, Morocco</span>
+                    <div class="qualification__calendar">
+                       <i class="uil uil-calendar-alt"></i>
+                       2020 - 2025
+                    </div>
+                </div>
+
+                <div>
+                    <span class="qualification__rounder"></span>
+                </div>
+            </div> 
+
+            </div>
+            
+            <!--==================== QUALIFICATION CONTENT 2 ====================-->
+            <div class="qualification__content" data-content id="work">
+                <!--==================== QUALIFICATION 1 ====================--> 
+                <div class="qualification__data">
+                    <div>
+                        <h3 class="qualification__title">Data Engineer Intern</h3>
+                        <span class="qualification__subtitle">Bcp - Casablanca</span>
+                        <div class="qualification__calendar">
+                           <i class="uil uil-calendar-alt"></i>
+                           July 25 - Sep 25
+                        </div>
+                    </div>
+   
+                    <div>
+                        <span class="qualification__rounder"></span>
+                        <span class="qualification__line"></span>
+                    </div>
+                </div>
+                
+                <!--==================== QUALIFICATION 2 ====================--> 
+                <div class="qualification__data">
+                   <div></div>
+                   <div>
+                      <span class="qualification__rounder"></span>
+                      <span class="qualification__line"></span>
+                   </div>
+   
+                   <div>
+                       <h3 class="qualification__title">Data Analyst Intern</h3>
+                       <span class="qualification__subtitle">FENIE BROSSETTE - Médiouna (Casablanca)</span>
+                       <div class="qualification__calendar">
+                          <i class="uil uil-calendar-alt"></i>
+                          Sept 25 - Oct 25
+                       </div>
+                   </div>
+               </div> 
+   
+               <!--==================== QUALIFICATION 3 ====================--> 
+               <div class="qualification__data">
+                   <div>
+                       <h3 class="qualification__title">Data Scientist Intern</h3>
+                       <span class="qualification__subtitle">Novec - Salé</span>
+                       <div class="qualification__calendar">
+                          <i class="uil uil-calendar-alt"></i>
+                          July 25 - Aug 25
+                       </div>
+                   </div>
+   
+                   <div>
+                       <span class="qualification__rounder"></span>
+                       <span class="qualification__line"></span>
+                   </div>
+               </div> 
+
+               <!--==================== QUALIFICATION 4 ====================--> 
+               <div class="qualification__data">
+                   <div></div>
+                   <div>
+                      <span class="qualification__rounder"></span>
+                   </div>
+   
+                   <div>
+                       <h3 class="qualification__title">Internship in Machine Learning/IA</h3>
+                       <span class="qualification__subtitle">Ministère de l'intérieur - Tinghir</span>
+                       <div class="qualification__calendar">
+                          <i class="uil uil-calendar-alt"></i>
+                          July 24 - Sep 24
+                       </div>
+                   </div>
+               </div> 
+          
+               </div> 
+             
+               </div>
+            </div>
+        </section>
+      
+        <!--==================== SERVICES ====================-->
+<section class="services section" id="services">
+    <h2 class="section__title">Services</h2>
+    <span class="section__subtitle">What I offer</span>
+
+    <div class="services__container container grid">
+        <!--==================== SERVICE 1: Data Engineering ====================-->
+        <div class="services__content">
+            <div>
+                <i class="uil uil-database services__icon"></i>
+                <h3 class="services__title">Data Engineering<br></h3>
+            </div>
+            <span class="button button--flex button--small button--link services__button">
+                View more
+                <i class="uil uil-arrow-right button__icon"></i>
+            </span>
+
+            <div class="services__modal">
+                <div class="services__modal-content">
+                    <h4 class="services__modal-title">Data Engineering<br></h4>
+                    <i class="uil uil-times services__modal-close"></i>
+
+                    <ul class="services__modal-services grid">
+                        <li class="services__modal-service">
+                            <i class="uil uil-check-circle services__modal-icon"></i>
+                            <p>Building and optimizing data pipelines.</p>
+                        </li>
+
+                        <li class="services__modal-service">
+                            <i class="uil uil-check-circle services__modal-icon"></i>
+                            <p>Designing, implementing, and maintaining databases (PostgreSQL, MySQL, SQL Server).</p>
+                        </li>
+
+                        <li class="services__modal-service">
+                            <i class="uil uil-check-circle services__modal-icon"></i>
+                            <p>Implementing big data solutions with Spark, Airflow, and Kafka.</p>
+                        </li>
+
+                        <li class="services__modal-service">
+                            <i class="uil uil-check-circle services__modal-icon"></i>
+                            <p>Data integration and transformation using Dremio and other ETL tools.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!--==================== SERVICE 2: Cloud Computing ====================-->
+        <div class="services__content">
+            <div>
+                <i class="uil uil-cloud services__icon"></i>
+                <h3 class="services__title">Cloud Computing<br>with Azure</h3>
+            </div>
+            <span class="button button--flex button--small button--link services__button">
+                View more
+                <i class="uil uil-arrow-right button__icon"></i>
+            </span>
+
+            <div class="services__modal">
+                <div class="services__modal-content">
+                    <h4 class="services__modal-title">Cloud Computing<br>with Azure</h4>
+                    <i class="uil uil-times services__modal-close"></i>
+
+                    <ul class="services__modal-services grid">
+                        <li class="services__modal-service">
+                            <i class="uil uil-check-circle services__modal-icon"></i>
+                            <p>Expertise in Azure services and tools.</p>
+                        </li>
+
+                        <li class="services__modal-service">
+                            <i class="uil uil-check-circle services__modal-icon"></i>
+                            <p>Data management and analysis using Azure Data Factory and Synapse.</p>
+                        </li>
+
+                        <li class="services__modal-service">
+                            <i class="uil uil-check-circle services__modal-icon"></i>
+                            <p>Building data-driven dashboards and reports with Power BI.</p>
+                        </li>
+
+                        <li class="services__modal-service">
+                            <i class="uil uil-check-circle services__modal-icon"></i>
+                            <p>Integrating data workflows with GCP for scalable cloud solutions.</p>
+                        </li>
+
+                        <li class="services__modal-service">
+                            <i class="uil uil-check-circle services__modal-icon"></i>
+                            <p>Optimizing cloud infrastructure for data storage and processing on AWS.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!--==================== SERVICE 3: Machine Learning ====================-->
+        <div class="services__content">
+            <div>
+                <i class="uil uil-robot services__icon"></i>
+                <h3 class="services__title">Machine Learning<br></h3>
+            </div>
+            <span class="button button--flex button--small button--link services__button">
+                View more
+                <i class="uil uil-arrow-right button__icon"></i>
+            </span>
+
+            <div class="services__modal">
+                <div class="services__modal-content">
+                    <h4 class="services__modal-title">Machine Learning<br></h4>
+                    <i class="uil uil-times services__modal-close"></i>
+
+                    <ul class="services__modal-services grid">
+                        <li class="services__modal-service">
+                            <i class="uil uil-check-circle services__modal-icon"></i>
+                            <p>Developing and deploying machine learning models.</p>
+                        </li>
+
+                        <li class="services__modal-service">
+                            <i class="uil uil-check-circle services__modal-icon"></i>
+                            <p>Specializing in neural machine translation and other advanced ML models.</p>
+                        </li>
+
+                        <li class="services__modal-service">
+                            <i class="uil uil-check-circle services__modal-icon"></i>
+                            <p>Data preprocessing and feature engineering.</p>
+                        </li>
+
+                        <li class="services__modal-service">
+                            <i class="uil uil-check-circle services__modal-icon"></i>
+                            <p>Integrating ML models with cloud platforms like Google Cloud Console.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!--==================== PORTFOLIO ====================-->
+
+
+        <!--==================== PROJECT IN MIND ====================-->
+        <section class="project section">
+
+            <div class="project__bg">
+                <div class="project__container container grid">
+                    <div class="project__data">
+                        <h2 class="project__title">You have a new project?</h2>
+                        <p class="project__description">Contact me now and get discounts on your projects.</p>
+                        <a href="#contact" class="button button--flex button--white">Contact me
+                            <i class="uil uil-message project__icon button__icon"></i>
+                        </a>
+                       
+                    </div>
+                    <!-- <img src="assets/img/project.png" alt="" class="project__img"> -->
+                </div>
+            </div>
+
+        </section>
+
+        
+        <!--==================== CONTACT ME ====================-->
+        <section class="contact section" id="contact">
+            <h2 class="section__title">Contact me</h2>
+            <span class="section__subtitle">Get in touch</span>
+
+            <div class="contact__container container grid">
+                <div>
+                    <div class="contact__information">
+                        <i class="uil uil-phone-alt contact__icon"></i>
+
+                        <div>
+                            <h3 class="contact__title">Discuss with me</h3>
+                            <span class="contatc__subtitle">linkedin</span>
+                        </div>
+                    </div>
+
+                    <div class="contact__information">
+                        <i class="uil uil-envelope contact__icon"></i>
+
+                        <div>
+                            <h3 class="contact__title">E-mail</h3>
+                            <span class="contatc__subtitle">kamalbenomar67@gmail.com</span>
+                        </div>
+                    </div>
+
+                    <div class="contact__information">
+                        <i class="uil uil-map-marker contact__icon"></i>
+
+                        <div>
+                            <h3 class="contact__title">Location</h3>
+                            <span class="contatc__subtitle">Casablanca, Morocco</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form action="" class="contact__form grid">
+                    <div class="contact__inputs grid">
+                        <div class="contact__content">
+                            <label for="" class="contact__label">Name</label>
+                            <input type="text" class="contact__input">
+                        </div>
+
+                        <div class="contact__content">
+                            <label for="" class="contact__label">E-mail</label>
+                            <input type="email" class="contact__input">
+                        </div>
+                    </div>
+
+                    <div class="contact__content">
+                        <label for="" class="contact__label">Subject</label>
+                        <input type="text" class="contact__input">
+                    </div>
+
+                    <div class="contact__content">
+                        <label for="" class="contact__label">Description</label>
+                        <textarea name="" id="" cols="0" rows="7" class="contact__input"></textarea>
+                    </div>
+
+                    <div>
+                        <a href="#" class="button button--flex">
+                            Send message
+                            <i class="uil uil-message button__icon"></i>
+                        </a>
+                    </div>
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+    <!--==================== FOOTER ====================-->
+    <footer class="footer">
+
+        <div class="footer__bg">
+            <div class="footer__container container grid">
+                <div>
+                    <h1 class="footer__title">Kamal Ben Omar</h1>
+                    <span class="footer__subtitle">Data Engineering & Business Intelligence Student</span>
+                </div>
+
+                <ul class="footer__links">
+                    <li>
+                        <a href="#services" class="footer__link">Services</a>
+                    </li>
+                    <li>
+                        <a href="#portfolio" class="footer__link">Portfolio</a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="footer__link">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="footer__socials">
+                    <a href="https://www.linkedin.com/in/kamal-ben-omar/" target="_blank" class="footer__social">
+                        <i class="uil uil-linkedin-alt"></i>
+                    </a>
+                    
+                    <a href="https://github.com/kamal-Ben-Omar" target="_blank" class="footer__social">
+                        <i class="uil uil-github-alt"></i>
+                    </a>
+                </div>
+            </div>
+            <p class="footer__copy">2026; Ben Omar Kamal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!--==================== SCROLL TOP ====================-->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="uil uil-arrow-up scrollup__icon"></i>
+    </a>
+    
+
+    <!--==================== SWIPER JS ====================-->
+    <script src="./packages/js/swiper-bundle.min.js"></script>
+
+    <!--==================== MAIN JS ====================-->
+    <script src="./packages/js/main.js"></script>
+</body>
+
+</html>
